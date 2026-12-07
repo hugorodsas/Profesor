@@ -1,4 +1,5 @@
 public class Profesor {
+    //Creamos las variables, los constructores y los getters y los setters
     private String nombre, departamento;
     private double salario;
 
@@ -40,7 +41,7 @@ public class Profesor {
         }
         this.salario = salario;
     }
-
+    //Creamos los metodos toString y mostrarInformacion
     @Override
     public String toString() {
         return "Profesor{" +
